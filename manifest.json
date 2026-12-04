@@ -1,0 +1,21 @@
+{
+  "id": "RealRoads",
+  "version": "0.2.22",
+  "display_name": "Real Road Network",
+  "description_short": "English: Build roads and route vehicles through them. / Français : construisez des routes et faites-y circuler les véhicules.",
+  "description_long": "English: Research urban roads and highways with rotatable 90-degree bends. Vehicles prefer roads and can also travel over terrain. / Français : recherchez les routes urbaines et les autoroutes avec des virages à 90 degrés orientables. Les véhicules privilégient les routes et peuvent aussi rouler sur le terrain.",
+  "authors": [
+    "Raptor_zenith"
+  ],
+  "primary_dlls": [
+    "0Harmony.dll",
+    "RealRoads.dll"
+  ],
+  "primary_mod_class_name": "RealRoads.RealRoadsMod",
+  "non_locking_dll_load": true,
+  "can_add_to_saved_game": true,
+  "can_remove_from_saved_game": true,
+  "min_game_version": "0.8.8d",
+  "max_verified_game_version": "0.8.8d",
+  "feedback_url": "https://discord.gg/wfS8Us3gHd"
+}

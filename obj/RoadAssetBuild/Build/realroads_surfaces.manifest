@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.19f1
+CRC: 2758525225
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f59f7fe143c7a33cad3ea28627f4bf7f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 95fcc49bea9561007c79bdf2ad78e2e1
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ffd3e6bfc2e18be630d3ef5aef48c81e
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/RealRoads/Models/autoroute.prefab
+- Assets/RealRoads/Models/autoroute-corner.prefab
+- Assets/RealRoads/Models/route-corner.prefab
+- Assets/RealRoads/Models/route.prefab
+Dependencies: []

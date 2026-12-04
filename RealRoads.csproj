@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>RealRoads</AssemblyName>
+    <RootNamespace>RealRoads</RootNamespace>
+    <COI_MANAGED_DIR Condition="'$(COI_MANAGED_DIR)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Captain of Industry\Captain of Industry_Data\Managed</COI_MANAGED_DIR>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Mafi">
+      <HintPath>$(COI_MANAGED_DIR)\Mafi.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Mafi.Core">
+      <HintPath>$(COI_MANAGED_DIR)\Mafi.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Mafi.Base">
+      <HintPath>$(COI_MANAGED_DIR)\Mafi.Base.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Mafi.Unity">
+      <HintPath>$(COI_MANAGED_DIR)\Mafi.Unity.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Mafi.UnityCore">
+      <HintPath>$(COI_MANAGED_DIR)\Mafi.UnityCore.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(COI_MANAGED_DIR)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(COI_MANAGED_DIR)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" GeneratePathProperty="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="$(PkgLib_Harmony)\lib\net48\0Harmony.dll" Link="0Harmony.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="coiroadmod\**\*.cs" />
+    <Compile Remove="UnityTools\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="manifest.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="changelog.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="AssetBundles\realroads_surfaces" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Assets\RealRoads\**\*.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Assets\RealRoads\**\*.blend" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Assets\RealRoads\**\*.fbx" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Assets\RealRoads\**\*.obj" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,133 @@
+Real Road Network 0.2.22
+
+English
+- Corrected road speed limits to use tiles per simulation tick, matching native vehicle driving data.
+- Road limits now accommodate the peak forward speed of registered vehicles.
+- Ground road footprints now reserve a below-grade pavement layer and expose a ground-level vehicle surface, allowing terrain approaches and crossings near warehouses.
+- Ground road driving follows terrain height.
+- Source changes only. Compilation and in-game comparison at 1x and 3x speed remain pending.
+
+Français
+- Correction des limites routières en tuiles par tick de simulation, selon les données natives des véhicules.
+- Les limites routières tiennent compte de la vitesse maximale des véhicules enregistrés.
+- Les emprises routières réservent désormais une dalle sous le niveau du sol et déclarent une surface carrossable au sol, pour permettre les approches et traversées près des entrepôts.
+- Les véhicules sur les routes au sol suivent la hauteur du terrain.
+- Sources uniquement. Compilation et comparaison en jeu aux vitesses x1 et x3 à effectuer.
+
+Real Road Network 0.2.21
+
+English
+- Added urban and highway T-junctions and crossroads to the Roads menu and Road construction research.
+- Each junction connects every incoming lane to the other open branches, including straight and turning movements.
+- Junction surfaces are generated from their occupied tiles using the existing asphalt material.
+- Added native concrete floor surfaces under occupied road tiles to suppress terrain grass.
+- Sources only. Compilation and in-game validation are pending.
+
+Français
+- Ajout de carrefours en T et en croix, urbains et autoroutiers, au menu Routes et à la recherche Construction routière.
+- Chaque carrefour relie les voies entrantes aux autres branches ouvertes pour aller tout droit ou tourner.
+- Les chaussées des carrefours sont générées depuis leurs cases occupées avec le matériau asphalté existant.
+- Ajout de surfaces natives en béton sous les cases occupées par les routes pour supprimer l’herbe du terrain.
+- Sources uniquement. Compilation et validation en jeu à effectuer.
+
+Real Road Network 0.2.20
+
+English
+- Added the UnityEngine.PhysicsModule reference required by Collider and BoxCollider.
+
+Français
+- Ajout de la référence UnityEngine.PhysicsModule nécessaire aux types Collider et BoxCollider.
+
+Real Road Network 0.2.19
+
+English
+- Reduced occupied tiles around straight roads and bends to follow their driving lanes while keeping existing piece origins and connections.
+- Replaced the tall selection collider with a thin surface collider so trucks above the road can be selected.
+- Added a yellow arrow on access pieces pointing towards open terrain.
+- Derived terrain access coordinates from generated lane endpoints and the layout origin.
+- Source changes only. Compilation and in-game validation are pending.
+
+Français
+- Réduction des cases occupées autour des routes et virages pour suivre les voies, en conservant les origines et raccords existants.
+- Remplacement du collider de sélection haut par une surface mince pour permettre la sélection des camions sur la chaussée.
+- Ajout sur les accès d’une flèche jaune dirigée vers le terrain libre.
+- Calcul des coordonnées d’accès à partir des extrémités des voies et de l’origine de l’emprise.
+- Modifications des sources uniquement. Compilation et validation en jeu à effectuer.
+
+Real Road Network 0.2.18
+
+English
+- Increased the routing preference for usable paths through Real Road Network roads and highways. Trips can still use open terrain.
+
+Français
+- Préférence accrue pour les trajets praticables qui empruntent les routes et autoroutes de Real Road Network. Les véhicules peuvent toujours emprunter le terrain libre.
+
+Real Road Network 0.2.17
+
+English
+- Moved access points far enough from the road footprint to fit the clearance of stock trucks on open terrain.
+
+Français
+- Éloignement des points d’accès de l’emprise routière pour laisser la place au gabarit des camions du jeu sur le terrain libre.
+
+Real Road Network 0.2.16
+
+English
+- Added urban road and highway access pieces to connect the road network to open terrain. Place one at each end of the route you want trucks to use.
+
+Français
+- Ajout des accès à la route urbaine et à l’autoroute pour relier le réseau au terrain libre. Place un accès à chaque extrémité du trajet routier.
+
+Real Road Network 0.2.15
+
+English
+- Corrected the placement of straight and curved road meshes by removing a duplicate layout-origin offset.
+
+Français
+- Correction du placement des chaussées droites et courbes en supprimant le décalage d’origine appliqué deux fois.
+
+Real Road Network 0.2.14
+
+English
+- Added a Roads button to the construction toolbar. Research Road construction after Advanced Concrete to unlock the pieces.
+- Reduced the price per piece to 5 concrete slabs, 2 construction parts and 1 iron for urban roads, and 10, 4 and 2 for highways.
+- Flattened the straight road meshes in the Unity asset generator. Regenerate the AssetBundle to apply the new profile.
+
+Français
+- Ajout du bouton Routes dans le menu de construction. Les pièces se débloquent avec Construction routière après Béton avancé.
+- Réduction du prix par pièce à 5 dalles en béton, 2 pièces de construction et 1 fer pour les routes urbaines, et à 10, 4 et 2 pour les autoroutes.
+- Aplatissement des maillages droits dans le générateur Unity. Régénérer le bundle pour appliquer le nouveau profil.
+
+Real Road Network 0.2.13
+
+English
+- Account for the layout centre when positioning straight and curved road surfaces.
+
+Français
+- Tient compte du centre de l’emprise pour positionner la chaussée des lignes droites et des virages.
+
+Real Road Network 0.2.12
+
+English
+- Apply the lane alignment offset to the visible road surface while preserving the placement grid and collider.
+
+Français
+- Applique le décalage des voies à la chaussée visible et conserve la grille de placement et le volume de collision à leur origine.
+
+Real Road Network 0.2.11
+
+English
+- Align straight roads and bends with the placement grid and lane positions.
+
+Français
+- Aligne les lignes droites et les virages sur la grille de placement et sur la position des voies.
+
+Real Road Network 0.2.10
+
+English
+- Restored native vehicle routing. Vehicles can travel over terrain when roads are missing or incomplete and still prefer available roads.
+- Added textured 90-degree bends for urban roads and highways. Rotate each bend to place it in any of the four directions.
+
+Français
+- Rétablissement du routage natif. Les véhicules peuvent rouler sur le terrain quand le réseau routier est absent ou incomplet, tout en privilégiant les routes disponibles.
+- Ajout de virages texturés à 90 degrés pour la route urbaine et l’autoroute, orientables dans les quatre sens.
